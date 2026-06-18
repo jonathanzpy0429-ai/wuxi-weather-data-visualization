@@ -1,0 +1,70 @@
+.chart {
+  min-width: 0;
+  margin: 0;
+}
+
+.chart figcaption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.chart figcaption span {
+  color: #64748b;
+  font-size: 0.88rem;
+}
+
+.chart figcaption strong {
+  color: var(--trend-color);
+  font-size: 0.95rem;
+}
+
+.chart svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.gridLine {
+  stroke: rgba(100, 116, 139, 0.16);
+  stroke-width: 1;
+}
+
+.tickLabel,
+.axisLabel {
+  fill: #94a3b8;
+  font-size: 11px;
+}
+
+.area {
+  fill: var(--trend-color);
+  opacity: 0.08;
+}
+
+.line {
+  fill: none;
+  stroke: var(--trend-color);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+}
+
+.dot {
+  fill: #ffffff;
+  stroke: var(--trend-color);
+  stroke-width: 2;
+}
+
+.markedDot {
+  fill: var(--trend-color);
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.markerLabel {
+  fill: #111827;
+  font-size: 11px;
+  font-weight: 700;
+}

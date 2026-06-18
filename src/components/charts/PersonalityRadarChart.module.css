@@ -1,0 +1,43 @@
+.figure {
+  display: grid;
+  margin: 0;
+  place-items: center;
+}
+
+.figure svg {
+  width: min(100%, 300px);
+  height: auto;
+}
+
+.ring {
+  fill: none;
+  stroke: rgba(100, 116, 139, 0.22);
+  stroke-width: 1;
+}
+
+.axis {
+  stroke: rgba(100, 116, 139, 0.2);
+  stroke-width: 1;
+}
+
+.label {
+  fill: #475569;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.shape {
+  fill: rgba(56, 189, 248, 0.22);
+  stroke: none;
+}
+
+.stroke {
+  fill: none;
+  stroke: #0f766e;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.dot {
+  fill: #0f766e;
+}

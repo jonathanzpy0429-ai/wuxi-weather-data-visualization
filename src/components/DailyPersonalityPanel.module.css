@@ -1,0 +1,135 @@
+.panel {
+  align-self: start;
+  border: 1px solid rgba(17, 24, 39, 0.12);
+  background: #ffffff;
+  padding: 22px;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.panelHeader h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+.kicker {
+  margin: 0 0 10px;
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.mockBadge {
+  flex: none;
+  padding: 5px 8px;
+  border: 1px solid rgba(100, 116, 139, 0.18);
+  background: #eef2f3;
+  color: #64748b;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.empty {
+  margin: 0;
+  color: #64748b;
+}
+
+.dateRow {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.dateRow div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dateRow span {
+  color: #64748b;
+}
+
+.dateRow strong {
+  font-size: 1.1rem;
+}
+
+.dateRow p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.detailGrid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.9fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+}
+
+.scoreList {
+  display: grid;
+  gap: 12px;
+}
+
+.scoreList div {
+  display: grid;
+  grid-template-columns: 72px minmax(80px, 1fr) 48px;
+  gap: 10px;
+  align-items: center;
+}
+
+.scoreList span {
+  color: #475569;
+}
+
+.scoreList strong {
+  text-align: right;
+}
+
+.scoreList meter {
+  width: 100%;
+}
+
+.weatherFacts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 20px 0 0;
+}
+
+.weatherFacts div {
+  padding: 12px;
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  background: #f8fafc;
+}
+
+.weatherFacts dt {
+  color: #64748b;
+  font-size: 0.78rem;
+}
+
+.weatherFacts dd {
+  margin: 6px 0 0;
+  font-weight: 700;
+}
+
+@media (max-width: 720px) {
+  .detailGrid,
+  .weatherFacts {
+    grid-template-columns: 1fr;
+  }
+}

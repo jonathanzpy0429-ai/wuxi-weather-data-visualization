@@ -1,0 +1,139 @@
+.panel {
+  grid-column: 1 / -1;
+  border: 1px solid rgba(17, 24, 39, 0.12);
+  background: #ffffff;
+  padding: 22px;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.panelHeader h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+.kicker {
+  margin: 0 0 10px;
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.mockBadge {
+  flex: none;
+  padding: 5px 8px;
+  border: 1px solid rgba(100, 116, 139, 0.18);
+  background: #eef2f3;
+  color: #64748b;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.dimensionSwitch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.dimensionButton,
+.activeDimensionButton {
+  border: 1px solid rgba(17, 24, 39, 0.12);
+  background: #ffffff;
+  color: #475569;
+  cursor: pointer;
+  padding: 8px 10px;
+}
+
+.activeDimensionButton {
+  border-color: var(--dimension-color);
+  color: #111827;
+  box-shadow: inset 0 -2px 0 var(--dimension-color);
+}
+
+.chartGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.insightGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.summaryBox,
+.turningBox {
+  border-top: 1px solid rgba(17, 24, 39, 0.1);
+  padding-top: 18px;
+}
+
+.summaryBox h3,
+.turningBox h3 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  letter-spacing: 0;
+}
+
+.summaryBox p:last-child {
+  margin: 0;
+  color: #475569;
+  line-height: 1.7;
+}
+
+.summaryBox strong {
+  color: #111827;
+  margin: 0 4px;
+}
+
+.turningList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.turningList article {
+  display: grid;
+  gap: 4px;
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  background: #f8fafc;
+  padding: 12px;
+}
+
+.turningList span {
+  color: #64748b;
+  font-size: 0.82rem;
+}
+
+.turningList strong {
+  font-size: 1rem;
+}
+
+.turningList em {
+  color: #475569;
+  font-size: 0.9rem;
+  font-style: normal;
+}
+
+@media (max-width: 860px) {
+  .chartGrid,
+  .insightGrid,
+  .turningList {
+    grid-template-columns: 1fr;
+  }
+}
